@@ -1,0 +1,620 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description"
+content="Estilo Urbano - Peluquería y barbería. Cortes, color, peinados y mucho más.">
+
+<title>Estilo Urbano | Peluquería & Barbería</title><style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#07090d;
+color:white;
+line-height:1.6;
+}
+
+/* DEMO */
+
+.demo{
+background:linear-gradient(90deg,#0878ff,#00b7ff);
+color:white;
+text-align:center;
+padding:10px 15px;
+font-weight:bold;
+font-size:14px;
+}
+
+/* NAV */
+
+nav{
+position:sticky;
+top:0;
+z-index:999;
+background:rgba(7,9,13,.95);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #1d2733;
+padding:15px 20px;
+}
+
+.nav-contenido{
+max-width:1100px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.marca{
+font-size:21px;
+font-weight:bold;
+}
+
+.marca span{
+color:#149cff;
+}
+
+nav a{
+color:#ddd;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+}
+
+nav a:hover{
+color:#149cff;
+}
+
+/* HERO */
+
+header{
+text-align:center;
+padding:90px 20px;
+background:
+radial-gradient(circle at 50% 20%,rgba(0,132,255,.22),transparent 35%),
+linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.85));
+border-bottom:1px solid #17202b;
+}
+
+.logo{
+font-size:70px;
+margin-bottom:10px;
+filter:drop-shadow(0 0 18px rgba(0,157,255,.35));
+}
+
+header h1{
+font-size:50px;
+letter-spacing:1px;
+}
+
+.subtitulo{
+color:#149cff;
+font-size:20px;
+font-weight:bold;
+margin-top:5px;
+}
+
+header p{
+color:#c8cdd3;
+max-width:680px;
+margin:15px auto;
+font-size:18px;
+}
+
+.boton{
+display:inline-block;
+margin-top:22px;
+padding:15px 28px;
+background:linear-gradient(90deg,#0878ff,#00b7ff);
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+box-shadow:0 8px 25px rgba(0,132,255,.22);
+transition:.3s;
+}
+
+.boton:hover{
+transform:translateY(-3px);
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+max-width:1050px;
+margin:auto;
+padding:35px 20px;
+}
+
+.seccion{
+background:linear-gradient(145deg,#11161d,#0c1015);
+padding:35px;
+margin-bottom:25px;
+border-radius:22px;
+border:1px solid #202b37;
+box-shadow:0 10px 35px rgba(0,0,0,.22);
+}
+
+h2{
+text-align:center;
+margin-bottom:12px;
+font-size:30px;
+}
+
+.intro{
+text-align:center;
+color:#aeb7c1;
+max-width:720px;
+margin:auto;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+margin-top:25px;
+}
+
+.servicio{
+background:#151c24;
+padding:25px 20px;
+border-radius:18px;
+text-align:center;
+border:1px solid #263442;
+transition:.3s;
+}
+
+.servicio:hover{
+transform:translateY(-5px);
+border-color:#159cff;
+}
+
+.icono{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.servicio h3{
+margin-bottom:7px;
+font-size:20px;
+}
+
+.servicio p{
+color:#aeb7c1;
+}
+
+/* PRECIOS */
+
+.precios{
+display:grid;
+gap:15px;
+margin-top:25px;
+}
+
+.precio{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#151c24;
+padding:18px 20px;
+border-radius:14px;
+border:1px solid #263442;
+}
+
+.precio strong{
+font-size:17px;
+}
+
+.valor{
+color:#16a5ff;
+font-weight:bold;
+font-size:18px;
+}
+
+/* GALERIA */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+margin-top:25px;
+}
+
+.foto{
+position:relative;
+height:270px;
+overflow:hidden;
+border-radius:17px;
+border:1px solid #263442;
+cursor:pointer;
+background:#111;
+}
+
+.foto img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+transition:.4s;
+}
+
+.foto:hover img{
+transform:scale(1.06);
+}
+
+.etiqueta{
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+padding:35px 15px 13px;
+background:linear-gradient(transparent,rgba(0,0,0,.9));
+font-weight:bold;
+}
+
+/* NOTA */
+
+.nota-fotos{
+text-align:center;
+color:#777;
+font-size:13px;
+margin-top:18px;
+}
+
+/* VISOR */
+
+.visor{
+display:none;
+position:fixed;
+z-index:3000;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.94);
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.visor img{
+max-width:95%;
+max-height:90%;
+border-radius:15px;
+}
+
+.cerrar{
+position:absolute;
+top:15px;
+right:25px;
+font-size:42px;
+color:white;
+cursor:pointer;
+}
+
+/* HORARIOS */
+
+.horarios{
+max-width:550px;
+margin:25px auto 0;
+}
+
+.dia{
+display:flex;
+justify-content:space-between;
+padding:13px 5px;
+border-bottom:1px solid #26303a;
+color:#dce2e8;
+}
+
+/* UBICACION */
+
+.ubicacion{
+text-align:center;
+}
+
+.ubicacion p{
+color:#aeb7c1;
+margin:5px 0;
+}
+
+/* CONTACTO */
+
+.contacto{
+text-align:center;
+background:
+radial-gradient(circle at center,rgba(0,132,255,.16),transparent 60%),
+#10161d;
+border-color:#1c78b8;
+}
+
+.contacto p{
+color:#c4ccd4;
+max-width:650px;
+margin:auto;
+}
+
+/* WEBNEXO */
+
+.webnexo{
+text-align:center;
+padding:25px 20px 5px;
+color:#777;
+font-size:13px;
+}
+
+.webnexo strong{
+color:#149cff;
+font-size:16px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+right:18px;
+bottom:18px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+color:white;
+font-size:29px;
+box-shadow:0 6px 25px rgba(0,0,0,.45);
+z-index:1000;
+}
+
+footer{
+text-align:center;
+padding:25px 20px 90px;
+color:#626a73;
+font-size:13px;
+}
+
+/* CELULAR */
+
+@media(max-width:700px){
+
+nav{
+padding:13px 15px;
+}
+
+.nav-contenido{
+justify-content:center;
+}
+
+nav .links{
+display:none;
+}
+
+header{
+padding:70px 18px;
+}
+
+.logo{
+font-size:60px;
+}
+
+header h1{
+font-size:38px;
+}
+
+header p{
+font-size:16px;
+}
+
+.seccion{
+padding:25px 18px;
+}
+
+h2{
+font-size:26px;
+}
+
+.galeria{
+grid-template-columns:1fr;
+}
+
+.foto{
+height:280px;
+}
+
+.precio{
+gap:15px;
+}
+
+}
+
+</style></head><body><!-- AVISO --><div class="demo">✨ PÁGINA DEMOSTRACIÓN — ASÍ PODRÍA VERSE TU NEGOCIO
+
+</div><!-- NAV --><nav><div class="nav-contenido"><div class="marca">
+Estilo <span>Urbano</span>
+</div><div class="links"><a href="#servicios">Servicios</a>
+
+<a href="#precios">Precios</a>
+
+<a href="#galeria">Trabajos</a>
+
+<a href="#ubicacion">Ubicación</a>
+
+</div></div></nav><!-- HERO --><header><div class="logo">✂️</div><h1>Estilo Urbano</h1><div class="subtitulo">
+PELUQUERÍA & BARBERÍA
+</div><p>
+Cortes, color, peinados y estilos personalizados
+para que luzcas como querés.
+</p><a
+class="boton"
+href="https://wa.me/5493815294478?text=Hola%20👋%20Vi%20la%20página%20de%20Estilo%20Urbano%20y%20quiero%20consultar%20por%20un%20turno."
+target="_blank">
+
+📲 Reservar turno
+
+</a></header><div class="contenedor"><!-- SERVICIOS --><section class="seccion" id="servicios"><h2>💇 Nuestros servicios</h2><p class="intro">Trabajamos con diferentes estilos y técnicas
+para adaptarnos a lo que estás buscando.
+
+</p><div class="servicios"><div class="servicio"><div class="icono">✂️</div><h3>Corte</h3><p>
+Cortes clásicos y modernos
+para diferentes estilos.
+</p></div><div class="servicio"><div class="icono">🎨</div><h3>Color</h3><p>
+Coloración y cambios de look
+personalizados.
+</p></div><div class="servicio"><div class="icono">💇‍♀️</div><h3>Peinados</h3><p>
+Peinados para eventos,
+fiestas y ocasiones especiales.
+</p></div><div class="servicio"><div class="icono">🧔</div><h3>Barbería</h3><p>
+Corte masculino, barba
+y perfilado.
+</p></div></div></section><!-- PRECIOS --><section class="seccion" id="precios"><h2>💰 Nuestros precios</h2><div class="precios"><div class="precio"><strong>✂️ Corte de cabello</strong>
+
+<span class="valor">$8.000</span>
+
+</div><div class="precio"><strong>🧔 Corte + barba</strong>
+
+<span class="valor">$11.000</span>
+
+</div><div class="precio"><strong>🎨 Coloración</strong>
+
+<span class="valor">Desde $18.000</span>
+
+</div><div class="precio"><strong>💇‍♀️ Peinado</strong>
+
+<span class="valor">Desde $10.000</span>
+
+</div></div><p class="intro" style="margin-top:18px;font-size:13px;">*Precios utilizados únicamente como ejemplo
+para esta demostración.
+
+</p></section><!-- GALERIA --><section class="seccion" id="galeria"><h2>📸 Nuestro trabajo</h2><p class="intro">Una muestra de cómo podría verse
+la galería de un negocio real.
+
+</p><div class="galeria"><!-- FOTO 1 --><div class="foto"
+onclick="abrirFoto(this.querySelector('img').src)"><img
+src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80"
+alt="Peluquería">
+
+<div class="etiqueta">
+✂️ Corte y estilo
+</div></div><!-- FOTO 2 --><div class="foto"
+onclick="abrirFoto(this.querySelector('img').src)"><img
+src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80"
+alt="Salón de peluquería">
+
+<div class="etiqueta">
+🎨 Coloración
+</div></div><!-- FOTO 3 --><div class="foto"
+onclick="abrirFoto(this.querySelector('img').src)"><img
+src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80"
+alt="Trabajo de peluquería">
+
+<div class="etiqueta">
+💇‍♀️ Peinados
+</div></div><!-- FOTO 4 --><div class="foto"
+onclick="abrirFoto(this.querySelector('img').src)"><img
+src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80"
+alt="Barbería">
+
+<div class="etiqueta">
+🧔 Barbería
+</div></div></div><p class="nota-fotos">📌 Imágenes utilizadas únicamente como demostración.
+En una página real se utilizan las fotografías del negocio.
+
+</p></section><!-- HORARIOS --><section class="seccion"><h2>🕐 Horarios</h2><div class="horarios"><div class="dia">
+<strong>Lunes</strong>
+<span>09:00 - 20:00</span>
+</div><div class="dia">
+<strong>Martes</strong>
+<span>09:00 - 20:00</span>
+</div><div class="dia">
+<strong>Miércoles</strong>
+<span>09:00 - 20:00</span>
+</div><div class="dia">
+<strong>Jueves</strong>
+<span>09:00 - 20:00</span>
+</div><div class="dia">
+<strong>Viernes</strong>
+<span>09:00 - 20:00</span>
+</div><div class="dia">
+<strong>Sábado</strong>
+<span>09:00 - 18:00</span>
+</div><div class="dia">
+<strong>Domingo</strong>
+<span>Cerrado</span>
+</div></div></section><!-- UBICACION --><section class="seccion ubicacion" id="ubicacion"><h2>📍 ¿Dónde estamos?</h2><p>
+San Miguel de Tucumán
+</p><p>
+📍 Dirección de ejemplo:
+Avenida Principal 123
+</p><a
+class="boton"
+href="https://www.google.com/maps/search/?api=1&query=San+Miguel+de+Tucuman"
+target="_blank">
+
+📍 Ver ubicación
+
+</a></section><!-- CONTACTO --><section class="seccion contacto"><h2>📲 ¿Querés reservar tu turno?</h2><p>Escribinos por WhatsApp y consultá
+disponibilidad y horarios.
+
+</p><a
+class="boton"
+href="https://wa.me/5493815294478?text=Hola%20👋%20Quiero%20consultar%20por%20un%20turno%20en%20Estilo%20Urbano."
+target="_blank">
+
+💬 Consultar por WhatsApp
+
+</a></section><!-- WEBNEXO --><div class="webnexo">Creado como demostración por
+
+<br><strong>WEBNEXO</strong>
+
+<br>Páginas web modernas para hacer crecer tu negocio.
+
+</div></div><!-- VISOR DE FOTOS --><div
+class="visor"
+id="visor"
+onclick="cerrarFoto()"><span class="cerrar">
+&times;
+</span><img
+id="fotoGrande"
+src=""
+alt="Imagen ampliada">
+
+</div><!-- WHATSAPP --><a
+class="whatsapp"
+href="https://wa.me/5493815294478?text=Hola%20👋%20Quiero%20consultar%20por%20un%20turno%20en%20Estilo%20Urbano."
+target="_blank"
+aria-label="WhatsApp">
+
+💬
+
+</a><footer>© 2026 - Estilo Urbano
+
+<br>Página demostración — WebNexo
+
+</footer><script>
+
+function abrirFoto(src){
+
+document.getElementById("fotoGrande").src=src;
+
+document.getElementById("visor").style.display="flex";
+
+}
+
+function cerrarFoto(){
+
+document.getElementById("visor").style.display="none";
+
+}
+
+</script></body></html>
